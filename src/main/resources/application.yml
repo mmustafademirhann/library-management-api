@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: library-management-api
+  datasource:
+    url: jdbc:h2:mem:library
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+library:
+  max-active-loans: 3
+  loan-period-days: 14
